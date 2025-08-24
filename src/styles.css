@@ -1,0 +1,33 @@
+:root{
+--c-base: #37353E;
+--c-darker: #44444E;
+--c-light: #D3DAD9;
+--c-accent: #715A5A;
+}
+
+
+body{ background: linear-gradient(180deg, var(--c-base), #2c2b32); color: var(--c-light); }
+
+
+.navbar, .offcanvas{ background-color: var(--c-darker) !important; }
+.navbar-brand, .nav-link{ color: var(--c-light) !important; }
+.btn-accent{ background-color: var(--c-accent); color: #fff; border: none; }
+.btn-accent:hover{ filter: brightness(1.05); }
+
+
+.card.movie{
+background: #2f2e35; border: 1px solid #474653; color: var(--c-light);
+}
+.card.movie .card-title{ color: #fff; }
+.card.movie .badge{ background: var(--c-accent); }
+
+
+.form-control, .form-select{ background:#2b2a31; border-color:#545363; color: var(--c-light); }
+.form-control::placeholder{ color:#9aa0a6; }
+.form-check-input{ background:#2b2a31; border-color:#545363; }
+
+
+.section-title{ color:#fff; border-left: 6px solid var(--c-accent); padding-left: .6rem; }
+
+
+.footer{ color:#a8b0b0; }
